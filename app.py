@@ -239,7 +239,7 @@ if user_input:
                 response = client.messages.create(
                     model="claude-sonnet-5",
                     max_tokens=2000,
-                    system=SYSTEM_PROMPT,
+                    system=system_prompt,
                     tools=TOOLS,
                     messages=messaggi_api
                 )
